@@ -1,0 +1,31 @@
+{
+    "servers": {
+        "sayHello": {
+            "type": "stdio",
+            "command": "C:\\Users\\Mega-PC\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "main.py"
+            ]
+        },
+         "calculator": {
+            "type": "stdio",
+            "command": "C:\\Users\\Mega-PC\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "calculator.py"
+            ]
+        },
+        "flightsInfo": {
+            "type": "stdio",
+            "command": "C:\\Users\\Mega-PC\\.local\\bin\\uv.exe",
+            "args": [
+                "run",
+                "flights_server.py"
+            ]
+        }
+
+
+
+    }
+}
